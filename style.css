@@ -1,0 +1,77 @@
+       body {
+           font-family: 'Inter', sans-serif;
+           background-color: #f3f4f6;
+           -webkit-tap-highlight-color: transparent;
+       }
+
+       .drawer-up {
+           animation: slideUpDrawer 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+       }
+
+       @keyframes slideUpDrawer {
+           from {
+               transform: translateY(100%);
+           }
+
+           to {
+               transform: translateY(0);
+           }
+       }
+
+       body.checkout-open {
+           overflow: hidden;
+       }
+
+       .btn-touch-scale:active {
+           transform: scale(0.97);
+       }
+
+@keyframes subirDrawer {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes descerDrawer {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+}
+
+.animar-abrir {
+    animation: subirDrawer 0.4s ease forwards;
+}
+
+.animar-fechar {
+    animation: descerDrawer 0.3s ease forwards;
+}
+
+
+.botao-click {
+    transition: transform 0.1s ease;
+}
+
+.botao-click:active {
+    transform: scale(0.92);
+}
+
+    
+@keyframes pulseCarrinho {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+.animar-carrinho {
+    animation: pulseCarrinho 0.3s ease;
+}
